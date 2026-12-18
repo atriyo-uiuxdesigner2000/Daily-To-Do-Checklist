@@ -1,0 +1,6 @@
+{
+  "name": "Daily To-Do Checklist",
+  "description": "A calm, zero-friction, offline-capable daily to-do checklist with subtasks, priority cycling, drag-and-drop reordering, automatic daily rollover, and JSON/text/print export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
